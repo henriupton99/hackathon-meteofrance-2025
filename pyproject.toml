@@ -1,0 +1,18 @@
+[project]
+name = "hackathon-defi-5"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "matplotlib>=3.10.7",
+    "netcdf4>=1.7.3",
+    "numpy>=2.2.6",
+    "scikit-learn>=1.7.2",
+    "xarray>=2025.6.1",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.1.0",
+]
